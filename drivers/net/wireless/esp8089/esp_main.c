@@ -49,12 +49,12 @@ static char *modparam_eagle_path = "/lib/firmware";
 module_param_named(eagle_path, modparam_eagle_path, charp, 0444);
 MODULE_PARM_DESC(eagle_path, "eagle path");
 
-bool mod_support_no_txampdu()
+bool mod_support_no_txampdu(void)
 {
 	return modparam_no_txampdu;
 }
 
-bool mod_support_no_rxampdu()
+bool mod_support_no_rxampdu(void)
 {
 	return modparam_no_rxampdu;
 }
